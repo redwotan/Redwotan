@@ -7,7 +7,7 @@
 
   <title>Redwotan | Referral Codes, Rewards & Money-Making Apps NZ</title>
 
-  <meta name="description" content="Discover referral codes, sign-up offers and money-making apps available to explore in New Zealand. Find individual app guides and referral information from Redwotan.">
+  <meta name="description" content="Explore referral codes, survey platforms, gaming rewards and money-making apps. Discover individual guides and referral links from Redwotan.">
 
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://redwotan.github.io/">
@@ -19,9 +19,24 @@
 
   <meta name="theme-color" content="#101411">
 
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Redwotan",
+    "url": "https://redwotan.github.io/",
+    "description": "An independent directory of referral codes, rewards apps and online earning platform guides.",
+    "inLanguage": "en-NZ"
+  }
+  </script>
+
   <style>
     * {
       box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
@@ -33,7 +48,7 @@
     }
 
     header {
-      padding: 25px 20px;
+      padding: 24px 20px;
       border-bottom: 1px solid #26332a;
       background: #141b16;
     }
@@ -82,27 +97,45 @@
       margin-top: 35px;
     }
 
+    h3 {
+      margin-top: 0;
+      color: #eaf5ec;
+      font-size: 21px;
+    }
+
     p {
       color: #b7c2b9;
     }
 
+    a {
+      color: #a4e8b3;
+    }
+
     .intro {
-      max-width: 650px;
+      max-width: 680px;
       font-size: 17px;
     }
 
+    .directory {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+      margin: 22px 0;
+    }
+
     .card {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
       background: #171f19;
       border: 1px solid #2b3a2e;
       border-radius: 14px;
       padding: 24px;
-      margin: 18px 0;
+      min-width: 0;
     }
 
-    .card h3 {
-      margin-top: 0;
-      color: #eaf5ec;
-      font-size: 21px;
+    .card p {
+      flex-grow: 1;
     }
 
     .code {
@@ -110,36 +143,41 @@
       background: #0d130f;
       border: 1px dashed #5a9869;
       border-radius: 8px;
-      padding: 8px 15px;
+      padding: 7px 13px;
       color: #a4e8b3;
       font-family: monospace;
-      font-size: 19px;
+      font-size: 18px;
       letter-spacing: 2px;
-      margin: 8px 0;
+      margin: 5px 0 12px;
     }
 
     .button {
       display: inline-block;
       background: #a4e8b3;
-      color: #102015;
-      padding: 11px 19px;
+      color: #102015 !important;
+      padding: 12px 19px;
       border-radius: 8px;
       font-weight: bold;
       text-decoration: none;
       margin-top: 12px;
+      text-align: center;
     }
 
     .button:hover {
       background: #c0f5cb;
     }
 
-    a {
-      color: #a4e8b3;
-    }
-
     .muted {
       font-size: 13px;
       color: #87948a;
+    }
+
+    .disclosure {
+      background: #171f19;
+      border: 1px solid #2b3a2e;
+      border-radius: 12px;
+      padding: 20px;
+      margin-top: 25px;
     }
 
     footer {
@@ -149,25 +187,26 @@
       color: #87948a;
       font-size: 13px;
     }
-  </style>
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Redwotan",
-    "url": "https://redwotan.github.io/",
-    "description": "A directory of referral codes, rewards apps and money-making app guides.",
-    "inLanguage": "en-NZ"
-  }
-  </script>
+    @media (max-width: 500px) {
+      .hero {
+        padding-top: 45px;
+      }
+
+      .directory {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
 <header>
   <div class="container">
-    <a class="brand" href="https://redwotan.github.io/">REDWOTAN</a>
+    <a class="brand" href="https://redwotan.github.io/">
+      REDWOTAN
+    </a>
   </div>
 </header>
 
@@ -179,94 +218,109 @@
     <h1>Discover apps.<br>Explore rewards.</h1>
 
     <p class="intro">
-      Welcome to Redwotan. This website collects information about
-      referral programmes, survey platforms, rewards apps and other
-      ways to earn online.
+      Welcome to Redwotan. This website collects information
+      about referral programmes, survey platforms, gaming
+      rewards apps and other ways to earn online.
     </p>
 
     <p>
-      Browse individual app guides to find referral information,
-      sign-up instructions and useful details before joining.
+      Browse individual guides to find referral links,
+      sign-up information and useful details before joining.
     </p>
   </section>
 
-  <section>
+  <section id="referral-guides">
+
     <h2>Available referral guides</h2>
 
-    <div class="card">
-      <h3>AttaPoll – Survey Rewards App</h3>
+    <div class="directory">
 
-      <p>
-        AttaPoll is a mobile survey platform where users can
-        participate in surveys. Read the New Zealand referral
-        guide to find the sign-up link and referral code.
-      </p>
+      <!-- ATTAPOLL -->
 
-      <p><strong>Referral code:</strong></p>
-      <div class="code">pvlqs</div>
+      <article class="card">
+        <h3>AttaPoll – Survey Rewards App</h3>
 
-      <br>
+        <p>
+          AttaPoll is a mobile survey platform where users
+          can participate in surveys and receive rewards
+          subject to eligibility and platform conditions.
+        </p>
 
-      <a class="button"
-         href="/attapoll-referral-code-nz/"
-         aria-label="Read the AttaPoll referral guide">
-        View AttaPoll guide
-      </a>
+        <p><strong>Referral code:</strong></p>
 
-      <p class="muted">
-        A referral benefit may be available under the app's
-        current referral terms. Check eligibility with AttaPoll.
-      </p>
+        <div class="code">pvlqs</div>
+
+        <a class="button"
+           href="https://redwotan.github.io/attapoll-referral-code-nz/">
+          View AttaPoll Guide
+        </a>
+
+        <p class="muted">
+          Read the guide for referral details and sign-up information.
+        </p>
+      </article>
+
+      <!-- ROLLERCOIN -->
+
+      <article class="card">
+        <h3>RollerCoin – Crypto Mining Game</h3>
+
+        <p>
+          RollerCoin is a browser-based cryptocurrency mining
+          simulation game featuring mini-games, virtual mining
+          equipment and a digital rewards ecosystem.
+        </p>
+
+        <a class="button"
+           href="https://redwotan.github.io/rollercoin/">
+          View RollerCoin Guide
+        </a>
+
+        <p class="muted">
+          Explore the platform, gameplay and referral programme.
+          Rewards are not guaranteed.
+        </p>
+      </article>
+
     </div>
+
   </section>
 
-<div class="card">
-  <h3>RollerCoin – Crypto Mining Simulation Game</h3>
-
-  <p>
-    Explore RollerCoin, a browser-based mining simulation
-    game featuring mini-games, virtual mining equipment
-    and a digital rewards system.
-  </p>
-
-  <a class="button" href="/rollercoin/">
-    View RollerCoin guide
-  </a>
-
-  <p class="muted">
-    Includes a referral link. Rewards and eligibility
-    depend on RollerCoin's current terms.
-  </p>
-</div>
-
   <section>
-    <h2>About this website</h2>
+    <h2>About Redwotan</h2>
 
     <p>
       Redwotan is an independent directory of referral links
       and information about online earning platforms.
-      Each guide is intended to explain the relevant app,
-      referral details and how to find out more.
+      Each individual page focuses on a particular app or
+      service and provides relevant referral information.
     </p>
 
     <p>
-      New guides may be added as more platforms are researched.
+      More guides will be added as additional platforms
+      are researched and reviewed.
     </p>
   </section>
 
-  <section>
+  <section class="disclosure">
     <h2>Referral disclosure</h2>
 
     <p>
       Some links on this website are referral links.
-      If you sign up using one, the website owner may receive
-      a referral benefit. This does not mean that any reward
-      or payment is guaranteed.
+      If someone joins using a referral link, the website
+      owner may receive a referral benefit.
+    </p>
+
+    <p>
+      Referral benefits, eligibility and rewards depend
+      on each platform's current terms. No earnings
+      or rewards are guaranteed.
     </p>
 
     <p>
       Redwotan is independent and is not affiliated with
-      or endorsed by the apps mentioned unless explicitly stated.
+      or endorsed by the platforms mentioned unless
+      explicitly stated.
     </p>
   </section>
 
@@ -275,7 +329,12 @@
 <footer>
   <div class="container">
     <p>© 2026 Redwotan. Independent referral information.</p>
-    <p><a href="/sitemap.xml">XML Sitemap</a></p>
+
+    <p>
+      <a href="https://redwotan.github.io/sitemap.xml">
+        XML Sitemap
+      </a>
+    </p>
   </div>
 </footer>
 
